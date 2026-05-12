@@ -15,7 +15,7 @@ The dataset contained several data quality issues that needed to be addressed be
 ---
 
 ## Dataset Information
-The dataset contains HR-related employee records used for practicing data cleaning and exploratory data analysis techniques.
+The dataset contains HR-related employee records used for practicing data cleaning techniques.
 
 ---
 
@@ -40,29 +40,17 @@ The dataset contains HR-related employee records used for practicing data cleani
 
 ---
 
-## Exploratory Data Analysis (EDA)
-Performed exploratory analysis to:
-- Understand employee data distributions
-- Identify missing value patterns
-- Detect anomalies and inconsistencies
-- Explore workforce-related trends
-
----
-
 ## Project Structure
 
 ```text
-hr-data-cleaning-sql/
+hr-data-cleaning/
 │
 ├── dataset/
-│   ├── hr_records_raw.csv
-│   └── hr_records_cleaned.csv
+│   ├── cleaned_hr_data.csv
+│   └── raw_hr_data.csv
 │
 ├── sql/
-│   ├── data_cleaning.sql
-│   └── exploratory_analysis.sql
-│
-├── screenshots/
+│   ├── hr_data.sql
 │
 └── README.md
 ```
@@ -70,10 +58,9 @@ hr-data-cleaning-sql/
 ---
 
 ## Files Included
-- `hr_records_raw.csv` — Original dataset
-- `hr_records_cleaned.csv` — Cleaned dataset
-- `data_cleaning.sql` — SQL queries used for cleaning
-- `exploratory_analysis.sql` — SQL queries used for analysis
+- `raw_hr_data.csv` — Original dataset
+- `cleaned_hr_data.csv` — Cleaned dataset
+- `hr_data.sql` — SQL queries used for cleaning
 
 ---
 
@@ -82,7 +69,6 @@ hr-data-cleaning-sql/
 - Common Table Expressions (CTEs)
 - Window Functions
 - Data Validation
-- Exploratory Data Analysis (EDA)
 - Problem Solving
 
 ---
